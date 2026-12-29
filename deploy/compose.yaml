@@ -1,0 +1,16 @@
+services:
+  rooms:
+    image: node:24-alpine
+    restart: unless-stopped
+    user: "1000:1000"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 192m
+    pids_limit: 64
+    env_file: /etc/lantern/rooms.env
+    environment:
+      BIND: 0.0.0.0
+    ports: ["127.0.0.1:3174:3174"]
+    volumes: ["./server.mjs:/app/server.mjs:ro"]
+    command: ["node", "/app/server.mjs"]

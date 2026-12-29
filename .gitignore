@@ -1,3 +1,7 @@
 node_modules/
 upstream/
 .DS_Store
+dist/
+.env*
+*.private
+*.webloc

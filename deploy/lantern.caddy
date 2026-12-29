@@ -4,8 +4,11 @@ lantern.stevenfan.dev {
 		X-Robots-Tag "noindex, nofollow, noarchive"
 		X-Content-Type-Options "nosniff"
 		Referrer-Policy "no-referrer"
-		Content-Security-Policy "default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+		Content-Security-Policy "default-src 'none'; connect-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
 	}
+	@assets path /game-*.js /grove.webp
+	header @assets Cache-Control "public, max-age=86400"
+	reverse_proxy /api/room 127.0.0.1:3174
 	root * /etc/caddy/lantern
 	file_server
 }

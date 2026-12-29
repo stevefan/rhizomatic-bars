@@ -2,23 +2,23 @@
   "quest": [
     {
       "collection": "pub.rhizomatic.object2p1",
-      "rkey": "24be8edd7912606fb5c6eefb38d204236adce2c79bbf8462f557ee27b8921289",
-      "cid": "bafyreid4jmgyvjmxygd43g5oxveydkajwmo2pzrrlwlyz2qxrodyxrh2j4",
+      "rkey": "3ce5ebf93393c4ecdf73dc544afb8f82e08dec7ff527c3bce958b95c75728f75",
+      "cid": "bafyreih7ce3nt6yj6aynls4yakxp3lqomrfxk4hit5gmlaxfnikv2xpgze",
       "value": {
         "$type": "pub.rhizomatic.object2p1",
         "data": {
-          "$bytes": "iHRyaGl6b21hdGljLmFzc2VydGlvbgJpcHJldmlldy4xWCDJJDz9dGkU/vaTFiL+FY2aEK4a71x257bZy4DWna2WtPb29oSDZGdhbWWCAnZsYW50ZXJuLzEvYmFycy0xZjQwZWE09oNlc2hvcmWCAml3b29kX2ZpcmX2g2ZicmlkZ2WCAmpmaXJlX21ldGFs9oNlZ3JvdmWCAm93YXRlcl90cmFuc2NlbmT2"
+          "$bytes": "iHRyaGl6b21hdGljLmFzc2VydGlvbgJpcHJldmlldy4xWCCFMdUu1iHxOGYHc0OPc8G9qJIy5DRd5Kk+S4Vhu1ov2/b29oSDZGdhbWWCAnZsYW50ZXJuLzEvYmFycy0xZjQwZWE09oNlc2hvcmWCAml3b29kX2ZpcmX2g2ZicmlkZ2WCAmpmaXJlX21ldGFs9oNlZ3JvdmWCAm93YXRlcl90cmFuc2NlbmT2"
         }
       }
     },
     {
       "collection": "pub.rhizomatic.object2p1",
-      "rkey": "0b7c0257f9e85d0bd5576b559135898d7e54060c63938db65152498318855932",
-      "cid": "bafyreicohjb7bihu7qkfxdnsr2bzoscg7t5djool7ur56moccvugchcksi",
+      "rkey": "45c1da1ab0803986ebdc2b7f2a9aa2474e284f3bc3b824d69a03ae3366b7dbfd",
+      "cid": "bafyreigkc32km6txibsbunrpybeio35vtwomgyk3zavecepuf6tx4rec2i",
       "value": {
         "$type": "pub.rhizomatic.object2p1",
         "data": {
-          "$bytes": "hnRyaGl6b21hdGljLnNpZ25hdHVyZQJpcHJldmlldy4xWCDJJDz9dGkU/vaTFiL+FY2aEK4a71x257bZy4DWna2WtFggJL6O3XkSYG+1xu77ONIEI2rc4sebv4Ri9VfuJ7iSEolYQMQtWSbex6PdAMGtm0MhQTVsYH/NZ5Es6bDDqv75zg9y+yyN0har+k9YrfOHbeT2RSdpQ8R+V6mdkLeAJhTAXQQ="
+          "$bytes": "hnRyaGl6b21hdGljLnNpZ25hdHVyZQJpcHJldmlldy4xWCCFMdUu1iHxOGYHc0OPc8G9qJIy5DRd5Kk+S4Vhu1ov21ggPOXr+TOTxOzfc9xUSvuPguCN7H/1J8O86Vi5XHVyj3VYQIfybOHMr/1JwPfxh0K45ICqMXTTvYnUGfHWHshhVe1r/VeElbqmbYVKEQEP0nKONFSmzFKsB4RBotZ0gWMs0Qk="
         }
       }
     }
@@ -27,23 +27,23 @@
     [
       {
         "collection": "pub.rhizomatic.object2p1",
-        "rkey": "73f4028fbc225a1361950bc9f3672c3a0ddd7da317b5d8f9a5945b5194dbe55e",
-        "cid": "bafyreictc6bwepw7ri2evwgz7q5nean4hqynpg6xlsbizeu5zlrstj47ei",
+        "rkey": "c441286a3af5125ccd90e9a8cb6d5b2122eceb643c297699bd92754025ee070f",
+        "cid": "bafyreid4fgn7zur4jiucxqgihvscsi2uc4wvjk545e5ug275n3vfgtobua",
         "value": {
           "$type": "pub.rhizomatic.object2p1",
           "data": {
-            "$bytes": "iHRyaGl6b21hdGljLmFzc2VydGlvbgJpcHJldmlldy4xWCBUcZbkoauO9Bit9rNIDCR5EnIP2hALVqU4ZeBcLiQn4fb29oWDZm1hc3RlcoICZWVtYmVy9oNlbGltaXSCAmEy9oNjcGluggJ4QDUzMDY5N2Y3NTJiN2I2NjdmYzYzYjgzZjUxOWVkZmZiZGMyZGExZTIzNTYzY2RkYTM5OTVjYTkxYTVkZmE4MzT2g2ZyZXdhcmSCAmVmbGFtZfaDZXF1ZXN0ggZYICS+jt15EmBvtcbu+zjSBCNq3OLHm7+EYvVX7ie4khKJ9g=="
+            "$bytes": "iHRyaGl6b21hdGljLmFzc2VydGlvbgJpcHJldmlldy4xWCCit7DmZ0rUHHjE9AqBH8FavRHVWVlO5VhvW2sdj8iFlfb29oWDZm1hc3RlcoICZWVtYmVy9oNlbGltaXSCAmEy9oNjcGluggJ4QDUzMDY5N2Y3NTJiN2I2NjdmYzYzYjgzZjUxOWVkZmZiZGMyZGExZTIzNTYzY2RkYTM5OTVjYTkxYTVkZmE4MzT2g2ZyZXdhcmSCAmVmbGFtZfaDZXF1ZXN0ggZYIDzl6/kzk8Ts33PcVEr7j4Lgjex/9SfDvOlYuVx1co919g=="
           }
         }
       },
       {
         "collection": "pub.rhizomatic.object2p1",
-        "rkey": "9ea4d5b67c0f72583c35d3fe981fce0f9ae4adb11d96328bbf14a4bec0393cb3",
-        "cid": "bafyreiduipwjbip57qc4gksz5aqmbwu2vn45inhcbrp6aaef7nl4sae6ce",
+        "rkey": "e4ada178041a70105499c6ae8603a12b4b8a3992d842130be8564fcdd652584d",
+        "cid": "bafyreifd4o4imiwxf2j4jh5shbwaqyin2mtj4ursn3nukxflch2lbihzii",
         "value": {
           "$type": "pub.rhizomatic.object2p1",
           "data": {
-            "$bytes": "hnRyaGl6b21hdGljLnNpZ25hdHVyZQJpcHJldmlldy4xWCBUcZbkoauO9Bit9rNIDCR5EnIP2hALVqU4ZeBcLiQn4Vggc/QCj7wiWhNhlQvJ82csOg3dfaMXtdj5pZRbUZTb5V5YQHJqOmT9W6/rEp3tra2I8C0phip79af+pc8GRCHO8ZB+glDOK7tinilKqsc3rvHdLpW00i8jg++wc33DZLazVAs="
+            "$bytes": "hnRyaGl6b21hdGljLnNpZ25hdHVyZQJpcHJldmlldy4xWCCit7DmZ0rUHHjE9AqBH8FavRHVWVlO5VhvW2sdj8iFlVggxEEoajr1ElzNkOmoy21bISLs62Q8KXaZvZJ1QCXuBw9YQNUSDS30npRoImDV42JTpy0s/RLGcUSeX7vOe63godL6dcXaTrHAqljTOy40PbG4SP0L5UbEE1QwRtBU8nsI3Aw="
           }
         }
       }
@@ -51,23 +51,23 @@
     [
       {
         "collection": "pub.rhizomatic.object2p1",
-        "rkey": "607057fc9a6be37d14b08338570b0ca94b33fa86782e25afe49d23de97a59aa6",
-        "cid": "bafyreiez3rmrvwu4saw23ore3blqqmau4rhxjh5fubdyuk275uxcz4bbe4",
+        "rkey": "303f2d02ce3df149a3a710b7eefeac0b4aaad6d582391b1c55bc23f177e27514",
+        "cid": "bafyreifh5gtqnr5hkskksendm6cctjvyveioggfo53je37cpojtcn7osmq",
         "value": {
           "$type": "pub.rhizomatic.object2p1",
           "data": {
-            "$bytes": "iHRyaGl6b21hdGljLmFzc2VydGlvbgJpcHJldmlldy4xWCC/kU90k1aMevIH+ZHfMzSyT4xjZrkYDTUoAgKzowIBw/b29oWDZm1hc3RlcoICZndpbGxvd/aDZWxpbWl0ggJhMfaDY3BpboICeEBmODZjNzM5OTU2MzY2ZWExMTMzYjcxYmZjYTkzZDYyNzdhZDUyZWZmMDRlZTI5OTg4Yjk5YzU2OTYyOGJkM2Ex9oNmcmV3YXJkggJkcmVlZPaDZXF1ZXN0ggZYICS+jt15EmBvtcbu+zjSBCNq3OLHm7+EYvVX7ie4khKJ9g=="
+            "$bytes": "iHRyaGl6b21hdGljLmFzc2VydGlvbgJpcHJldmlldy4xWCAoMjYZt7xdQ14guCsatgIpbxjQ1z77toBunk7q21FdvPb29oWDZm1hc3RlcoICZndpbGxvd/aDZWxpbWl0ggJhMfaDY3BpboICeEBmODZjNzM5OTU2MzY2ZWExMTMzYjcxYmZjYTkzZDYyNzdhZDUyZWZmMDRlZTI5OTg4Yjk5YzU2OTYyOGJkM2Ex9oNmcmV3YXJkggJkcmVlZPaDZXF1ZXN0ggZYIDzl6/kzk8Ts33PcVEr7j4Lgjex/9SfDvOlYuVx1co919g=="
           }
         }
       },
       {
         "collection": "pub.rhizomatic.object2p1",
-        "rkey": "f12dcce55ad97761c4bec115575a954bb2f2dbf559aff017b4fafd796a752f53",
-        "cid": "bafyreie6ipv2vyeb2aglcof7bu3nhkxisc53sxsb2bz3k6dtjejixv4n6e",
+        "rkey": "174f3e59e35eefa79424d53762af2f2b98a2396a796bc3f39c142de8cf3fc198",
+        "cid": "bafyreiakblyrbbqw5kbup2wtn5daylbocy4uzw2ohzsaxenx3jsoqnd6la",
         "value": {
           "$type": "pub.rhizomatic.object2p1",
           "data": {
-            "$bytes": "hnRyaGl6b21hdGljLnNpZ25hdHVyZQJpcHJldmlldy4xWCC/kU90k1aMevIH+ZHfMzSyT4xjZrkYDTUoAgKzowIBw1ggYHBX/Jpr430UsIM4VwsMqUsz+oZ4LiWv5J0j3pelmqZYQHLrJ2H7hG4dU4MVH4Ps0vf0b6SUWos+QOneoczNYE9fhxiwshFJU/ICDjiBptZsmmW0pOjv2HZB6nimOTF/hg4="
+            "$bytes": "hnRyaGl6b21hdGljLnNpZ25hdHVyZQJpcHJldmlldy4xWCAoMjYZt7xdQ14guCsatgIpbxjQ1z77toBunk7q21FdvFggMD8tAs498UmjpxC37v6sC0qq1tWCORscVbwj8XfidRRYQCtFrDrVXgzZbzYD2+++bkrnGv6f5TpjOBQ9kBdxL3vidL1MW07N3yvm3TR+f1tfIb475nQRSohg4RWpsfxVMA4="
           }
         }
       }

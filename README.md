@@ -4,12 +4,13 @@ Open [the standalone demo](The%20Lantern%20Crossing.html) or read [the walkthrou
 
 ## Build and test
 
-With Node 24, npm, git, curl and shasum, run these from a fresh checkout.
+With Node 24, npm, git, curl, cwebp and shasum, run these from a fresh checkout.
 
     sh setup.sh
     npm ci --ignore-scripts
     node build.js
     node test.js
+    node live-test.js
 
 The test uses installed Chrome via Playwright. It refreshes screenshots and a randomly signed sample. Recreate the zip with the command below.
 
@@ -24,15 +25,22 @@ The test uses installed Chrome via Playwright. It refreshes screenshots and a ra
 
 ## Moving between machines
 
-Each pair in the JSON envelope contains the AT records for one assertion and its detached proof. Each record has collection, rkey, cid and value. The collection is pub.rhizomatic.object2p1. The local carrier tag did:example:offline is a placeholder, never a verified identity. The outer JSON and slot ordering are demo-specific. No repository, account, relay, withdrawal history or network sync is required.
+Each pair in the JSON envelope contains the AT records for one assertion and its detached proof. Each record has collection, rkey, cid and value. The collection is pub.rhizomatic.object2p1. The local carrier tag did:example:offline is a placeholder, never a verified identity. The outer JSON and slot ordering are demo-specific. Offline mode requires no repository, account, relay or network sync.
 
-[Myk's carrier notes](https://github.com/bombadil-labs/rhizomatic/blob/fd24f20c09dddc0fe438818200b4a4a2e2da73c2/docs/alg2/atproto.md) and [disposable PDS trials](https://github.com/bombadil-labs/rhizomatic/blob/fd24f20c09dddc0fe438818200b4a4a2e2da73c2/typescript/trials/pds/REPORT.md) provide the next experiment. With explicit approval and fictional data, publish each participant's own records to their own PDS. Exchange a manifest of repository DIDs, collection, record keys and expected CIDs alongside an independently agreed quest Ref and trusted GM keys. Fetch records via com.atproto.repo.getRecord, verify transport and signatures separately, and re-run the pinned rules. A missing record should be shown as incomplete. Decide how to handle conflicting versions and withdrawals before live use. Public repositories are unsuitable for private coaching history. See [AT repositories](https://atproto.com/guides/data-repos).
+## Two live seats
 
-## Hosting
+Solo play stays local. Open the private host URL on the deployed site, play a crossing and choose **Host live as Ember**. Copy the Willow invite and send it to the second Game Master. Keep each address private. The server checks a separate bearer capability for each seat. No link grants the account password. Anyone who obtains a link can act as that seat. A signature proves authorship by an ephemeral key, without proving a person’s identity.
 
-[Play the hosted demo](https://lantern.stevenfan.dev/). The site is publicly reachable and requests no indexing. Only the standalone game is served. The server receives page requests. Gameplay and file operations remain in the browser.
+Each public room is stored in a single AT repository. The gateway writes signed bodies and proofs using [Rhizomatic’s AT carrier](https://github.com/bombadil-labs/rhizomatic/blob/fd24f20c09dddc0fe438818200b4a4a2e2da73c2/docs/alg2/atproto.md) under pub.rhizomatic.object2p1. A dev.stevenfan.lantern.room record keyed by the quest Ref points to the current pairs. Each update batches the new objects and room pointer through [applyWrites](https://github.com/bluesky-social/atproto/blob/main/lexicons/com/atproto/repo/applyWrites.json). Old signatures remain public. No personal names or capabilities are needed in the records. Use fictional moves only.
 
-The existing rhizomia-hil Caddy container imports /etc/caddy/lantern.caddy from its Caddyfile. The host mount is /pds/caddy/etc/caddy. The site configuration is in deploy/lantern.caddy. deploy/dns.json records the initial Route 53 CREATE and should not be reapplied during updates. Publishing is manual. After testing a new build, replace only lantern/index.html atomically and compare the HTTPS response with the local build.
+The gateway checks the quest, role, signature and reward. One process serializes writes and rejects stale replacements for the same seat. Browsers poll every 4.5 seconds while visible. The gateway refreshes unchanged rooms after 20 seconds and reads back its own writes immediately. A restart rebuilds state from the PDS. Keep one writer. No relay, external identity verification, automatic withdrawal handling or private data support is provided.
 
-    ssh root@5.78.90.96 'set -e; cd /pds/caddy/etc/caddy; cat > lantern.next; chmod 644 lantern.next; mv lantern.next lantern/index.html' < 'The Lantern Crossing.html'
-    curl -fsS https://lantern.stevenfan.dev/ | cmp - 'The Lantern Crossing.html'
+## Deployment
+
+The [hosted game](https://lantern.stevenfan.dev/) loads a small HTML shell, the compressed game bundle and WebP art. The standalone HTML and zip are for offline play. The PDS gateway only accepts the live table operations. Keep credentials outside the repository and web root.
+
+1. Configure a dedicated PDS writer. In a root-only /etc/lantern/rooms.env on the host, set ACCOUNT to the writer handle, APP_PASSWORD to an app password and HOST_SECRET to 32 random bytes encoded as 64 lowercase hex characters. The private launch URL ends in /#host= followed by that secret. Rotating the secret invalidates all seat URLs.
+2. Build and test. Run bash deploy/rooms.sh to install the isolated gateway. Then run bash deploy/site.sh to publish the browser assets and validate and reload the Caddy site. Review the target host first. The DNS file documents initial setup only.
+3. The default live-test.js runs two browsers against an in-memory repository fixture. LIVE_TEST=1 node live-test.js reads the host secret from stdin and publishes a synthetic quest and three signed rulings on the configured live deployment. Run that mode only when public test records are appropriate.
+
+All deployment steps are manual. No account secrets belong in Git, links in public issues, or screenshots.
