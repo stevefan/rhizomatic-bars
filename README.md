@@ -44,3 +44,9 @@ The [hosted game](https://lantern.stevenfan.dev/) loads a small HTML shell, the 
 3. The default live-test.js runs two browsers against an in-memory repository fixture. LIVE_TEST=1 node live-test.js reads the host secret from stdin and publishes a synthetic quest and three signed rulings on the configured live deployment. Run that mode only when public test records are appropriate.
 
 All deployment steps are manual. No account secrets belong in Git, links in public issues, or screenshots.
+
+## Check a real crossing
+
+With the build dependencies installed and setup.sh complete, run `node verify-room.js`. This reads the public test crossing directly from lantern.pds.stevenfan.dev, checks the signatures, reconstructs the three BARS moves and reruns both rules. Pass another 64-character quest Ref as the first argument to inspect another room. Never paste a private seat URL into a public issue.
+
+The live test on December 29, 2026 UTC used separate Chrome contexts. Both seats signed concurrently. Willow could not create a room or submit an Ember ruling. A refresh preserved both rewards. Raising Ember’s minimum from 2 to 3 removed Sunflame while Silver Reed remained. The verifier reads current records from the PDS and trusts the PDS for the current room pointer. It does not verify a full repository history or establish the human identity of a signer.

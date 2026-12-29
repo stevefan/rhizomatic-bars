@@ -44,15 +44,22 @@ if(!online){
 const b=await chromium.launch({channel:'chrome'})
 try{
  const e=await b.newPage(),w=await b.newPage({viewport:{width:390,height:830}})
- await e.context().grantPermissions(['clipboard-write','clipboard-read'],{origin})
+ await e.addInitScript(()=>Object.defineProperty(navigator,'clipboard',{value:{writeText:async text=>{window.invite=text}}}))
  const click=(p,a)=>p.locator('[data-act="'+a+'"]').click({timeout:16000})
- await e.goto(origin+'/#host='+key)
- await click(e,'sample');await click(e,'create')
+ if(online&&process.env.TEST_REF){
+   const ref=process.env.TEST_REF
+   const response=await fetch(origin+'/api/room',{method:'POST',headers:{origin,'content-type':'application/json',authorization:'Bearer '+key},body:JSON.stringify({action:'create',ref})})
+   const {seat}=await response.json()
+   await e.goto(origin+'/#room='+ref+'.'+seat)
+ }else{
+   await e.goto(origin+'/#host='+key)
+   await click(e,'sample');await click(e,'create')
+ }
  await click(e,'invite')
- const link=await e.evaluate(()=>navigator.clipboard.readText())
+ const link=await e.evaluate(()=>window.invite)
  assert(link.startsWith(origin+'/#room='))
  await w.goto(link)
- await w.locator('[data-act=sign1]').waitFor()
+ await w.locator('[data-act=sign1]').waitFor({timeout:12000})
  assert.equal(await w.locator('[data-act=sign0]').count(),0)
  assert.equal(await e.locator('[data-act=sign1]').count(),0)
  const [ref,token]=link.split('=')[1].split('.')
