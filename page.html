@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Lantern Crossing · BARS × Rhizomatic</title>
+<style>
+*{box-sizing:border-box}body{background:#101e20;color:#f9edd2;margin:0;font:16px/1.45 system-ui,sans-serif;--gold:#efbc71;--mute:#aec2b9;--line:#395051}
+body,button,select{color-scheme:dark}header,footer,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer,main{width:min(1160px,94%);margin:auto}header{padding:20px 0}footer{padding:15px 0 25px;font-size:13px;color:var(--mute)}
+main{display:grid;grid-template-columns:44% 56%;background:#14282a;border:1px solid var(--line);border-radius:18px;overflow:hidden;min-height:min(730px,82vh)}
+aside{background:center center/cover url(data:image/png;base64,ART);position:relative}
+article{padding:clamp(24px,4vw,62px);align-self:center;min-width:0}
+h1,h2,h3,strong{font:normal 47px/1.06 Georgia,serif;letter-spacing:-.03em;margin:14px 0}h1{font-size:clamp(45px,5vw,74px)}h3,strong{font-size:25px;letter-spacing:-.015em}
+p{color:#d3ded3;margin:12px 0 24px}p.story{font:21px/1.45 Georgia,serif}
+small,.label{font:600 11px/1.5 system-ui;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+button,select{background:none;border:1px solid #547070;color:inherit;padding:10px 15px;border-radius:8px;cursor:pointer;font:600 14px system-ui}
+button:hover,select:hover{background:#254042;border-color:var(--gold)}button.primary{background:#f5c57e;color:#152728;border:0;padding:15px 20px}button.primary:hover{background:#ffe1a3}
+button.link{border:none;color:var(--mute);padding:8px 2px}
+.choice,section{display:block;text-align:left;width:100%;margin:12px 0;border:1px solid #47605d;padding:17px;border-radius:12px;background:#1a3233}
+.choice strong{display:block;margin:6px 0}.choice span,.hint,details{font:14px/1.5 system-ui;color:var(--mute)}.choice b{float:right;color:var(--gold)}
+summary{cursor:pointer;color:var(--gold)}details{margin:16px 0}a{color:var(--gold)}
+hr{border:0;border-top:1px solid var(--line);margin:23px 0}select{padding:6px;background:#13282a}code,pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 monospace}
+dialog{max-width:min(92%,570px);color:inherit;background:#14282a;border:1px solid #627670;padding:25px;border-radius:12px}dialog::backdrop{background:#061012cc}
+#notice:empty{display:none}#notice{padding:14px;background:#483426;text-align:center}
+section strong{font-size:23px}section p{margin:8px 0}section:nth-of-type(2) small{color:#9fd6be}
+@media(max-width:760px){main{display:block}aside{height:32vh;background-position:50% 65%}header{padding:11px 0}header .label{font-size:10px;letter-spacing:.08em}header button{font-size:12px;padding:8px}h2{font-size:36px}article{padding:23px}button{padding:10px}p.story{font-size:19px}}
+</style>
+<header><span class="label">✧ &nbsp; BARS × Rhizomatic v2</span><nav><button class="link" id="about">How it works</button><button id="open">Open file ↑</button></nav></header>
+<div role="status" id="notice"></div>
+<main><aside role="img" aria-label="A traveler holds a lantern at a bridge beneath the moonlit willow"></aside><article id="app" aria-live="polite"></article></main>
+<footer><span>Wendell Britt’s BARS Engine &nbsp; × &nbsp; Mykola Bilokonsky’s Rhizomatic</span><span>Offline demo · Nothing uploaded</span></footer>
+<input hidden id="file" type="file" accept=".json,application/json">
+<dialog><button style="float:right" onclick="this.parentNode.close()">Close</button><h3>One quest, two readings</h3>
+<p>The story and both Game Masters were created for this demo. The six available actions and their energy changes come from the <a href="https://github.com/wendell-britt/bars-engine/blob/1f40ea447ced2bc2a06f449bab2fe129f7fa183f/src/lib/quest-grammar/move-engine.ts" target="_blank" rel="noopener">BARS move engine</a>. The prototype uses this module only.</p>
+<p>The player signs the three moves. Each judge runs a different <a href="https://github.com/bombadil-labs/rhizomatic/tree/fd24f20c09dddc0fe438818200b4a4a2e2da73c2/typescript" target="_blank" rel="noopener">Rhizomatic v2</a> program and signs the quest reference, rule version, threshold and reward. A new browser can rebuild each program and check the answer.</p>
+<h3>Play across devices</h3><p>Save the quest before judging. Send a copy and this HTML to each Game Master. Each opens the quest, sets one rule, signs one ruling and saves their file. Open both returned files in succession to combine them. Opening another ruling for the same seat replaces that seat in memory.</p>
+<p>Every signature uses a fresh demo key. It verifies the contents only. Anyone can play any role. Compare the quest reference separately. Save before closing or switching quests.</p>
+<p>Files contain <a href="https://github.com/bombadil-labs/rhizomatic/blob/main/docs/alg2/atproto.md" target="_blank" rel="noopener">AT Protocol records</a> in a local envelope. No account, repository writes, live sync or withdrawal tracking. Use fictional play only.</p>
+<details><summary>Credits &amp; licenses</summary>Original demo for Wendell. AI-generated illustration. Rhizomatic uses browser adapters for Node primitives.<pre>NOTICES</pre></details></dialog>
+<script>SCRIPT</script></html>

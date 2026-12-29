@@ -1,0 +1,76 @@
+{
+  "quest": [
+    {
+      "collection": "pub.rhizomatic.object2p1",
+      "rkey": "24be8edd7912606fb5c6eefb38d204236adce2c79bbf8462f557ee27b8921289",
+      "cid": "bafyreid4jmgyvjmxygd43g5oxveydkajwmo2pzrrlwlyz2qxrodyxrh2j4",
+      "value": {
+        "$type": "pub.rhizomatic.object2p1",
+        "data": {
+          "$bytes": "iHRyaGl6b21hdGljLmFzc2VydGlvbgJpcHJldmlldy4xWCDJJDz9dGkU/vaTFiL+FY2aEK4a71x257bZy4DWna2WtPb29oSDZGdhbWWCAnZsYW50ZXJuLzEvYmFycy0xZjQwZWE09oNlc2hvcmWCAml3b29kX2ZpcmX2g2ZicmlkZ2WCAmpmaXJlX21ldGFs9oNlZ3JvdmWCAm93YXRlcl90cmFuc2NlbmT2"
+        }
+      }
+    },
+    {
+      "collection": "pub.rhizomatic.object2p1",
+      "rkey": "0b7c0257f9e85d0bd5576b559135898d7e54060c63938db65152498318855932",
+      "cid": "bafyreicohjb7bihu7qkfxdnsr2bzoscg7t5djool7ur56moccvugchcksi",
+      "value": {
+        "$type": "pub.rhizomatic.object2p1",
+        "data": {
+          "$bytes": "hnRyaGl6b21hdGljLnNpZ25hdHVyZQJpcHJldmlldy4xWCDJJDz9dGkU/vaTFiL+FY2aEK4a71x257bZy4DWna2WtFggJL6O3XkSYG+1xu77ONIEI2rc4sebv4Ri9VfuJ7iSEolYQMQtWSbex6PdAMGtm0MhQTVsYH/NZ5Es6bDDqv75zg9y+yyN0har+k9YrfOHbeT2RSdpQ8R+V6mdkLeAJhTAXQQ="
+        }
+      }
+    }
+  ],
+  "rulings": [
+    [
+      {
+        "collection": "pub.rhizomatic.object2p1",
+        "rkey": "73f4028fbc225a1361950bc9f3672c3a0ddd7da317b5d8f9a5945b5194dbe55e",
+        "cid": "bafyreictc6bwepw7ri2evwgz7q5nean4hqynpg6xlsbizeu5zlrstj47ei",
+        "value": {
+          "$type": "pub.rhizomatic.object2p1",
+          "data": {
+            "$bytes": "iHRyaGl6b21hdGljLmFzc2VydGlvbgJpcHJldmlldy4xWCBUcZbkoauO9Bit9rNIDCR5EnIP2hALVqU4ZeBcLiQn4fb29oWDZm1hc3RlcoICZWVtYmVy9oNlbGltaXSCAmEy9oNjcGluggJ4QDUzMDY5N2Y3NTJiN2I2NjdmYzYzYjgzZjUxOWVkZmZiZGMyZGExZTIzNTYzY2RkYTM5OTVjYTkxYTVkZmE4MzT2g2ZyZXdhcmSCAmVmbGFtZfaDZXF1ZXN0ggZYICS+jt15EmBvtcbu+zjSBCNq3OLHm7+EYvVX7ie4khKJ9g=="
+          }
+        }
+      },
+      {
+        "collection": "pub.rhizomatic.object2p1",
+        "rkey": "9ea4d5b67c0f72583c35d3fe981fce0f9ae4adb11d96328bbf14a4bec0393cb3",
+        "cid": "bafyreiduipwjbip57qc4gksz5aqmbwu2vn45inhcbrp6aaef7nl4sae6ce",
+        "value": {
+          "$type": "pub.rhizomatic.object2p1",
+          "data": {
+            "$bytes": "hnRyaGl6b21hdGljLnNpZ25hdHVyZQJpcHJldmlldy4xWCBUcZbkoauO9Bit9rNIDCR5EnIP2hALVqU4ZeBcLiQn4Vggc/QCj7wiWhNhlQvJ82csOg3dfaMXtdj5pZRbUZTb5V5YQHJqOmT9W6/rEp3tra2I8C0phip79af+pc8GRCHO8ZB+glDOK7tinilKqsc3rvHdLpW00i8jg++wc33DZLazVAs="
+          }
+        }
+      }
+    ],
+    [
+      {
+        "collection": "pub.rhizomatic.object2p1",
+        "rkey": "607057fc9a6be37d14b08338570b0ca94b33fa86782e25afe49d23de97a59aa6",
+        "cid": "bafyreiez3rmrvwu4saw23ore3blqqmau4rhxjh5fubdyuk275uxcz4bbe4",
+        "value": {
+          "$type": "pub.rhizomatic.object2p1",
+          "data": {
+            "$bytes": "iHRyaGl6b21hdGljLmFzc2VydGlvbgJpcHJldmlldy4xWCC/kU90k1aMevIH+ZHfMzSyT4xjZrkYDTUoAgKzowIBw/b29oWDZm1hc3RlcoICZndpbGxvd/aDZWxpbWl0ggJhMfaDY3BpboICeEBmODZjNzM5OTU2MzY2ZWExMTMzYjcxYmZjYTkzZDYyNzdhZDUyZWZmMDRlZTI5OTg4Yjk5YzU2OTYyOGJkM2Ex9oNmcmV3YXJkggJkcmVlZPaDZXF1ZXN0ggZYICS+jt15EmBvtcbu+zjSBCNq3OLHm7+EYvVX7ie4khKJ9g=="
+          }
+        }
+      },
+      {
+        "collection": "pub.rhizomatic.object2p1",
+        "rkey": "f12dcce55ad97761c4bec115575a954bb2f2dbf559aff017b4fafd796a752f53",
+        "cid": "bafyreie6ipv2vyeb2aglcof7bu3nhkxisc53sxsb2bz3k6dtjejixv4n6e",
+        "value": {
+          "$type": "pub.rhizomatic.object2p1",
+          "data": {
+            "$bytes": "hnRyaGl6b21hdGljLnNpZ25hdHVyZQJpcHJldmlldy4xWCC/kU90k1aMevIH+ZHfMzSyT4xjZrkYDTUoAgKzowIBw1ggYHBX/Jpr430UsIM4VwsMqUsz+oZ4LiWv5J0j3pelmqZYQHLrJ2H7hG4dU4MVH4Ps0vf0b6SUWos+QOneoczNYE9fhxiwshFJU/ICDjiBptZsmmW0pOjv2HZB6nimOTF/hg4="
+          }
+        }
+      }
+    ]
+  ]
+}

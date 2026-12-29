@@ -1,0 +1,37 @@
+THE LANTERN CROSSING
+A BARS × Rhizomatic v2 experiment for Wendell Britt
+
+Open The Lantern Crossing.html in a desktop browser. It works offline.
+
+Wendell, what if two Game Masters could disagree about what a move
+means, and a player could carry both interpretations into another game?
+
+Try “Try a completed quest” and then “Run both rules.”
+
+Temper Action costs one energy. That's exactly the move Willow rewards
+for restraint. Raise Ember's minimum from 2 to 3 and sign again.
+Ember's reward disappears. Willow's stands. The player hasn't replayed
+the quest and the signed quest reference hasn't changed.
+
+Visit the estuary to use the remaining gift. Or play from the beginning
+and see what happens when you push ahead on the bridge.
+
+TO PLAY ON SEPARATE COMPUTERS
+
+1. After three choices, save the quest before signing either ruling.
+2. Give each GM the HTML and that same quest JSON. Compare the full
+   quest reference under Verified quest through a separate channel.
+3. Each GM opens the HTML, uses Open file, sets their own minimum,
+   signs just their own ruling and saves the resulting file.
+4. The player opens both returned files one after the other in the
+   same tab. Save the combined rulings. Open that file on a fresh
+   computer with the HTML to visit the estuary.
+
+Sample crossing.json is a finished example you can verify via Open file.
+Opening a different quest replaces the active one. Save before switching.
+For the same quest, a newly loaded ruling replaces the same seat.
+
+This uses the public BARS move engine and real Rhizomatic programs.
+The story, judges and rewards are inventions for this experiment.
+Keys are temporary and don't establish who a person is. The files carry
+AT Protocol records locally. Nothing goes to a live server.
